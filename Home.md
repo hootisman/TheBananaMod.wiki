@@ -8,6 +8,10 @@ that's right, your favorite mod. your **bread** and butter, the essence of the e
 
 this wiki will explain the ins and outs of the mod. 👍
 
-## Sections
-Items
-Blocks
+## Sections:
+*  [Bananas](https://github.com/hootisman/TheBananaMod/wiki/Bananas)
+*  [Bread Making](https://github.com/hootisman/TheBananaMod/wiki/Bread-Making)
+
+***
+
+![](https://media.discordapp.net/attachments/1004869962734780539/1062464734416355438/unknown.gif)
